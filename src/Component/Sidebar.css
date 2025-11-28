@@ -1,0 +1,47 @@
+/* Sidebar styles */
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    background-color: #343a40;
+    color: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding-top: 20px;
+  }
+  
+  .sidebar-title {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 30px;
+  }
+  
+  .sidebar-menu {
+    list-style-type: none;
+    padding-left: 0;
+  }
+  
+  .sidebar-menu li {
+    padding: 10px 15px;
+  }
+  
+  .sidebar-menu li a {
+    color: white;
+    text-decoration: none;
+    display: block;
+  }
+  
+  .sidebar-menu li a:hover {
+    background-color: #575757;
+  }
+  
+  /* Main content area */
+  .main-content {
+    margin-left: 250px;
+    padding: 20px;
+  }
+  
+  h1 {
+    color: #343a40;
+  }
+  
