@@ -65,12 +65,12 @@ const UserList = () => {
                   <tr>
                     <th scope="col">ID</th>
                     <th scope="col">Name</th>
-                    <th scope="col">Username</th>
+                    <th scope="col">Usernme</th>
                     <th scope="col">Email</th>
                     <th scope="col">Phone</th>
                     <th scope="col">Website</th>
                     <th scope="col">Company</th>
-                    <th scope="col">Address</th>
+                    <th scope="col">Addrrrrress</th>
                   </tr>
                 </thead>
                 <tbody>
